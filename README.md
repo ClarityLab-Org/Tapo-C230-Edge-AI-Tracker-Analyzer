@@ -1,15 +1,17 @@
 # TAPO C230 Edge AI Tracker & Analyzer
 
-### A high-performance, zero-latency computer vision and PTZ tracking system for TP-Link Tapo C230 cameras, powered by Nvidia Jetson.
+### A high-performance, Low-latency computer vision and PTZ tracking system for TP-Link Tapo C230 cameras, powered by Nvidia Jetson.
 
 ## 📌 Overview
-This repository contains an advanced edge-AI suite designed to interact with TP-Link Tapo security cameras over local networks. By leveraging asynchronous threading, FastAPI, and ONVIF protocols, this system bypasses standard network latency to achieve real-time physical motor tracking. It includes deep learning pipelines for behavior analysis, facial recognition, and true mathematical 3D spherical panorama stitching.
+This project is an advanced Edge AI platform designed for seamless integration with TP-Link Tapo security cameras over a local network. By combining FastAPI, asynchronous processing, and ONVIF-based camera control, the system enables low-latency, real-time camera interaction and intelligent motorized tracking of moving subjects.
+
+The platform extends beyond traditional video surveillance by combining real-time computer vision, facial recognition, behavior analysis, and automated event detection directly at the edge. Running on NVIDIA Jetson hardware, the solution uses GPU-accelerated AI inference to process video streams efficiently without relying on cloud services, ensuring enhanced privacy, reduced latency, and reliable operation even in offline environments.
 
 > **⚠️ Note:** This project uses ONVIF and unofficial RTSP methods. It is not affiliated with TP-Link. You must enable "Camera Account" (ONVIF/RTSP credentials) inside the official Tapo app for these scripts to function.
 
 ## 🧠 Key Features
 
-* **⚡ Zero-Latency PTZ Tracking:** Uses a decoupled asynchronous architecture and KCF tracking to physically pan and tilt the camera motors without network buffering lag.
+* **⚡ Low-Latency PTZ Tracking:** Uses a decoupled asynchronous architecture and KCF tracking to physically pan and tilt the camera motors without network buffering lag.
 * **🕵️ AI Behavior & Emotion Analysis:** Integrates YOLOv8 and DeepFace on background threads to detect complex actions (eating, drinking, working) and facial expressions seamlessly.
 * **🌐 FastAPI Web Interface:** A lightweight MJPEG web streaming dashboard to register faces, start/stop tracking, and monitor AI status natively in any browser.
 * **🌍 Mathematical 360° Panorama:** Bypasses standard 2D feature-matching to stitch twelve 30° incremental images into a flawless 360° spherical projection using absolute 3D rotation matrices.
